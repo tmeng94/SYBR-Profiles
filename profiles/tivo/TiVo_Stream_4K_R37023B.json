@@ -126,10 +126,10 @@
       "reportId": 12,
       "data": "23020000",
       "releaseLength": 4,
-      "keyX": 5,
-      "keyY": 1,
+      "keyX": 7,
+      "keyY": 2,
       "keyFn": false,
-      "keyLabel": "t",
+      "keyLabel": "h",
       "addedOrder": 8
     },
     {
@@ -137,10 +137,10 @@
       "reportId": 16,
       "data": "E2000000",
       "releaseLength": 4,
-      "keyX": 13,
-      "keyY": 1,
+      "keyX": 9,
+      "keyY": 3,
       "keyFn": false,
-      "keyLabel": "\\",
+      "keyLabel": "m",
       "addedOrder": 9
     },
     {
@@ -248,9 +248,9 @@
       "data": "A2010000",
       "releaseLength": 4,
       "keyX": 9,
-      "keyY": 3,
+      "keyY": 1,
       "keyFn": false,
-      "keyLabel": "m",
+      "keyLabel": "o",
       "addedOrder": 19
     },
     {

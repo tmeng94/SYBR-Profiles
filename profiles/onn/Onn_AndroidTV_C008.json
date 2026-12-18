@@ -169,9 +169,9 @@
       "data": "8D000000",
       "releaseLength": 4,
       "keyX": 6,
-      "keyY": 3,
+      "keyY": 2,
       "keyFn": false,
-      "keyLabel": "v",
+      "keyLabel": "g",
       "addedOrder": 12
     },
     {
@@ -201,10 +201,10 @@
       "reportId": 2,
       "data": "E2000000",
       "releaseLength": 4,
-      "keyX": 13,
-      "keyY": 1,
+      "keyX": 9,
+      "keyY": 3,
       "keyFn": false,
-      "keyLabel": "\\",
+      "keyLabel": "m",
       "addedOrder": 15
     },
     {

@@ -24,10 +24,10 @@
 | **OK** | `Enter` | Navigation |
 | **Back** | `Bksp` | Navigation |
 | **Home** | `h` | Navigation |
-| **Menu** | `m` | Menu / Options |
+| **Menu** | `o` | Menu / Options |
 | **Rewind** | `[` | Playback |
-| **Play/Pause** | `p` | Playback |
+| **Play/Pause** | `Space` | Playback |
 | **Fast Forward** | `]` | Playback |
 | **Vol Up** | `=` | Audio |
 | **Vol Down** | `-` | Audio |
-| **Mute** | `\` | Audio |
+| **Mute** | `m` | Audio |

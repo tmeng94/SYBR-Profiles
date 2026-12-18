@@ -14,7 +14,7 @@ Adding a profile only takes a few minutes and requires **zero coding**. Every JS
      - **Standard buttons:** `Power`, `Up`, `Down`, `Left`, `Right`, `OK`, `Back`, `Home`, `Menu`, `Source`, `Input`, `Guide`, `Info`, `Settings`, `Exit`, `TV`, `Vol Up`, `Vol Down`, `Mute`, `Channel Up`, `Channel Down`, `Play/Pause`, `Rewind`, `Fast Forward`, `0`–`9`.
      - **App shortcuts:** `YouTube`, `Netflix`, `Prime Video`, `Disney+`, `HBO Max`, `U-NEXT`.
    - Follow our **Standard Keymap** so users have muscle-memory across remotes, and make sure **no two buttons share the same key**:
-     - `Esc(\`)` -> `Power`, `; . , /` -> `Up`/`Down`/`Left`/`Right`, `Enter` -> `OK`, `Bksp` -> `Back`, `h` -> `Home`, `m` -> `Menu`, `s` -> `Source`/`Input`, `i` -> `Info`, `g` -> `Guide`, `=` / `-` -> `Vol Up` / `Vol Down`, `\` -> `Mute`, `]` / `[` -> `Channel Up`/`Fast Forward` and `Channel Down`/`Rewind`, `p` -> `Play/Pause` (or `Prime Video`).
+     - `Esc(\`)` -> `Power`, `; . , /` -> `Up`/`Down`/`Left`/`Right`, `Enter` -> `OK`, `Bksp` -> `Back`, `h` -> `Home`, `o` -> `Menu`, `g` -> `Guide`/`TV`, `s` -> `Source`/`Input`, `i` -> `Info`, `=` / `-` -> `Vol Up` / `Vol Down`, `m` -> `Mute`, `Space` -> `Play/Pause`, `]` / `[` -> `Channel Up`/`Fast Forward` and `Channel Down`/`Rewind`, `p` -> `Prime Video`.
      - If your remote has more buttons than keys, leave less-used ones unbound (`OPT`) so they remain available in `[LIST]` mode.
 3. **Test the saved profile** in **2. Emulate Remote** with your real TV / streaming box to make sure the buttons work as expected.
 

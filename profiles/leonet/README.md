@@ -27,7 +27,7 @@
 | **Home** | `h` | Navigation |
 | **Vol Up** | `=` | Audio |
 | **Vol Down** | `-` | Audio |
-| **Mute** | `\` | Audio |
+| **Mute** | `m` | Audio |
 | **Info** | `i` | Info |
 | **Shopping** | `c` | App Shortcut *(Cart)* |
 | **U-NEXT** | `u` | App Shortcut |

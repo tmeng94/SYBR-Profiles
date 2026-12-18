@@ -140,9 +140,9 @@
       "data": "40000000",
       "releaseLength": 4,
       "keyX": 9,
-      "keyY": 3,
+      "keyY": 1,
       "keyFn": false,
-      "keyLabel": "m",
+      "keyLabel": "o",
       "addedOrder": 9
     },
     {
@@ -161,10 +161,10 @@
       "reportId": 2,
       "data": "CD000000",
       "releaseLength": 4,
-      "keyX": 10,
-      "keyY": 1,
+      "keyX": 13,
+      "keyY": 3,
       "keyFn": false,
-      "keyLabel": "p",
+      "keyLabel": "Space",
       "addedOrder": 11
     },
     {
@@ -205,10 +205,10 @@
       "reportId": 2,
       "data": "E2000000",
       "releaseLength": 4,
-      "keyX": 13,
-      "keyY": 1,
+      "keyX": 9,
+      "keyY": 3,
       "keyFn": false,
-      "keyLabel": "\\",
+      "keyLabel": "m",
       "addedOrder": 15
     }
   ]

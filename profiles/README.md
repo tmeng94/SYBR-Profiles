@@ -23,13 +23,15 @@ All profiles share a consistent base layout so switching between different TVs o
 | **`;` `.` `,` `/`** | Up / Down / Left / Right | Arrow cluster |
 | **`Enter`** | OK / Select | Confirm |
 | **`Bksp`** | Back | Return / Previous screen |
-| **`h`** | Home | Launcher / Home *(TiVo uses `t` for TiVo Home)* |
-| **`m`** | Menu | Context / Options menu |
+| **`h`** | Home | Launcher / Home *(including `TiVo` on TiVo Stream 4K)* |
+| **`o`** | Menu / Options | Context / Options menu |
+| **`g`** | Guide / Live TV | Program guide / Live TV |
 | **`s`** | Source / Input | TV input switcher |
 | **`i`** | Info | Program / stream info |
 | **`=`** / **`-`** | Vol Up / Vol Down | Volume control |
-| **`\`** | Mute | Mute toggle |
+| **`m`** | Mute | Mute toggle |
+| **`Space`** | Play/Pause | Media playback toggle |
 | **`]`** / **`[`** | Channel Up / Down *(or Fast Forward / Rewind)* | Media seek / channel rockers |
 | **`1`–`9`, `0`** | Number Pad *(when present on remote)* | Channel digits |
 
-*(All other buttons — such as `Play/Pause`, `Guide`, `Settings`, `Netflix`, `YouTube`, `Prime Video`, `Disney+`, `HBO Max`, `U-NEXT` — are uniquely mapped per remote with zero duplicate keys. See each brand's README for the full table.)*
+*(All other buttons — such as `Settings`, `Bookmark`, `VOD`, `Netflix`, `YouTube`, `Prime Video`, `Disney+`, `HBO Max`, `U-NEXT` — are uniquely mapped per remote with zero duplicate keys. See each brand's README for the full table.)*

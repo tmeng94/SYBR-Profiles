@@ -25,12 +25,12 @@
 | **OK** | `Enter` | Navigation |
 | **Back** | `Bksp` | Navigation |
 | **Home** | `h` | Navigation |
-| **TV** | `v` | Live TV |
+| **TV** | `g` | Live TV / Guide |
 | **Settings** | `t` | Settings / Tools |
 | **Bookmark** | `b` | Favorite / Bookmark |
 | **Vol Up** | `=` | Audio |
 | **Vol Down** | `-` | Audio |
-| **Mute** | `\` | Audio |
+| **Mute** | `m` | Audio |
 | **Channel Up** | `]` | Channels |
 | **Channel Down** | `[` | Channels |
 | **YouTube** | `y` | App Shortcut |

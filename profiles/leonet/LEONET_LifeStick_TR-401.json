@@ -175,10 +175,10 @@
       "reportId": 2,
       "data": "000001",
       "releaseLength": 3,
-      "keyX": 13,
-      "keyY": 1,
+      "keyX": 9,
+      "keyY": 3,
       "keyFn": false,
-      "keyLabel": "\\",
+      "keyLabel": "m",
       "addedOrder": 13
     },
     {

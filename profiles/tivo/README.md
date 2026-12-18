@@ -25,15 +25,15 @@
 | **OK** | `Enter` | Navigation |
 | **Back** | `Bksp` | Navigation |
 | **Exit** | `e` | Navigation |
-| **TiVo** | `t` | Home / TiVo |
+| **TiVo** | `h` | Home / TiVo |
 | **Guide** | `g` | TV Guide |
-| **Menu** | `m` | Menu / Options |
+| **Menu** | `o` | Menu / Options |
 | **Info** | `i` | Info |
 | **VOD** | `v` | Video on Demand |
 | **Netflix** | `n` | App Shortcut |
 | **Vol Up** | `=` | Audio |
 | **Vol Down** | `-` | Audio |
-| **Mute** | `\` | Audio |
+| **Mute** | `m` | Audio |
 | **Channel Up** | `]` | Channels |
 | **Channel Down** | `[` | Channels |
 | **1** – **9**, **0** | `1` – `9`, `0` | Number Pad |

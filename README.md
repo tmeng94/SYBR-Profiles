@@ -38,8 +38,8 @@ Browse **[profiles/README.md](profiles/README.md)** for the full brand index, or
 All profiles follow a unified button naming format (`Power`, `OK`, `Vol Up`, `Channel Up`, etc.) and share consistent core Cardputer-Adv shortcuts — with **zero duplicate key mappings** inside any profile:
 
 - **Power:** `Esc(\`)` · **D-Pad:** `;` (Up), `.` (Dn), `,` (Lt), `/` (Rt) · **OK:** `Enter` · **Back:** `Bksp`
-- **Home:** `h` · **Menu:** `m` · **Source / Input:** `s` · **Info:** `i`
-- **Volume:** `=` (Up), `-` (Down), `\` (Mute) · **Channel / Seek:** `]` / `[`
+- **Home:** `h` · **Menu:** `o` · **Guide / Live TV:** `g` · **Source / Input:** `s` · **Info:** `i`
+- **Volume:** `=` (Up), `-` (Down), `m` (Mute) · **Play/Pause:** `Space` · **Channel / Seek:** `]` / `[`
 
 Check each brand folder's `README.md` (linked above) for streaming-app and model-specific shortcuts, or view all buttons on-device in SYBR's **`[LIST]`** mode (`OPT`).
 
