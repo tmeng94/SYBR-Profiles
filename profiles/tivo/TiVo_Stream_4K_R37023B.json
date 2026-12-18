@@ -60,10 +60,10 @@
       "reportId": 16,
       "data": "82000000",
       "releaseLength": 4,
-      "keyX": -1,
-      "keyY": -1,
+      "keyX": 3,
+      "keyY": 2,
       "keyFn": false,
-      "keyLabel": "",
+      "keyLabel": "s",
       "addedOrder": 2
     },
     {
@@ -137,10 +137,10 @@
       "reportId": 16,
       "data": "E2000000",
       "releaseLength": 4,
-      "keyX": -1,
-      "keyY": -1,
+      "keyX": 13,
+      "keyY": 1,
       "keyFn": false,
-      "keyLabel": "",
+      "keyLabel": "\\",
       "addedOrder": 9
     },
     {

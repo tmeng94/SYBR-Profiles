@@ -39,7 +39,7 @@
   ],
   "buttons": [
     {
-      "name": "power",
+      "name": "Power",
       "reportId": 2,
       "data": "000004",
       "releaseLength": 3,
@@ -50,7 +50,7 @@
       "addedOrder": 1
     },
     {
-      "name": "source",
+      "name": "Source",
       "reportId": 2,
       "data": "000008",
       "releaseLength": 3,
@@ -61,7 +61,7 @@
       "addedOrder": 2
     },
     {
-      "name": "up",
+      "name": "Up",
       "reportId": 2,
       "data": "000800",
       "releaseLength": 3,
@@ -72,7 +72,7 @@
       "addedOrder": 3
     },
     {
-      "name": "down",
+      "name": "Down",
       "reportId": 2,
       "data": "000400",
       "releaseLength": 3,
@@ -83,7 +83,7 @@
       "addedOrder": 4
     },
     {
-      "name": "left",
+      "name": "Left",
       "reportId": 2,
       "data": "080000",
       "releaseLength": 3,
@@ -94,7 +94,7 @@
       "addedOrder": 5
     },
     {
-      "name": "right",
+      "name": "Right",
       "reportId": 2,
       "data": "200000",
       "releaseLength": 3,
@@ -105,7 +105,7 @@
       "addedOrder": 6
     },
     {
-      "name": "ok",
+      "name": "OK",
       "reportId": 2,
       "data": "400000",
       "releaseLength": 3,
@@ -116,7 +116,7 @@
       "addedOrder": 7
     },
     {
-      "name": "back",
+      "name": "Back",
       "reportId": 2,
       "data": "001000",
       "releaseLength": 3,
@@ -138,7 +138,7 @@
       "addedOrder": 9
     },
     {
-      "name": "vol up",
+      "name": "Vol Up",
       "reportId": 2,
       "data": "000010",
       "releaseLength": 3,
@@ -149,7 +149,7 @@
       "addedOrder": 10
     },
     {
-      "name": "vol down",
+      "name": "Vol Down",
       "reportId": 2,
       "data": "000002",
       "releaseLength": 3,
@@ -160,7 +160,7 @@
       "addedOrder": 11
     },
     {
-      "name": "info",
+      "name": "Info",
       "reportId": 2,
       "data": "800000",
       "releaseLength": 3,
@@ -171,29 +171,29 @@
       "addedOrder": 12
     },
     {
-      "name": "mute",
+      "name": "Mute",
       "reportId": 2,
       "data": "000001",
       "releaseLength": 3,
-      "keyX": 9,
-      "keyY": 3,
+      "keyX": 13,
+      "keyY": 1,
       "keyFn": false,
-      "keyLabel": "m",
+      "keyLabel": "\\",
       "addedOrder": 13
     },
     {
-      "name": "shopping",
+      "name": "Shopping",
       "reportId": 2,
       "data": "020000",
       "releaseLength": 3,
-      "keyX": 10,
-      "keyY": 1,
+      "keyX": 5,
+      "keyY": 3,
       "keyFn": false,
-      "keyLabel": "p",
+      "keyLabel": "c",
       "addedOrder": 14
     },
     {
-      "name": "u-next",
+      "name": "U-NEXT",
       "reportId": 2,
       "data": "002000",
       "releaseLength": 3,
@@ -204,7 +204,7 @@
       "addedOrder": 15
     },
     {
-      "name": "netflix",
+      "name": "Netflix",
       "reportId": 2,
       "data": "010000",
       "releaseLength": 3,
@@ -215,7 +215,7 @@
       "addedOrder": 16
     },
     {
-      "name": "youtube",
+      "name": "YouTube",
       "reportId": 2,
       "data": "100000",
       "releaseLength": 3,
@@ -226,14 +226,14 @@
       "addedOrder": 17
     },
     {
-      "name": "prime video",
+      "name": "Prime Video",
       "reportId": 2,
       "data": "000100",
       "releaseLength": 3,
-      "keyX": 2,
-      "keyY": 2,
+      "keyX": 10,
+      "keyY": 1,
       "keyFn": false,
-      "keyLabel": "a",
+      "keyLabel": "p",
       "addedOrder": 18
     }
   ]

@@ -10,8 +10,12 @@ Adding a profile only takes a few minutes and requires **zero coding**. Every JS
 
 1. On your **M5Stack Cardputer-Adv**, open **SYBR** -> **1. Learn Remote** and pair with your physical remote.
 2. Record all buttons you have on the remote (even shortcut buttons like Netflix, YouTube, Guide, Input, etc.).
-   - Use clear, readable button names (e.g., `Power`, `Up`, `Down`, `Left`, `Right`, `OK`, `Back`, `Home`, `Vol Up`, `Vol Down`, `Mute`).
-   - Bind common keys intuitively (`Esc` -> Power, `; . , /` -> Up/Down/Left/Right, `Enter` -> OK, `Bksp` -> Back, `h` -> Home, `=` / `-` -> Vol Up / Vol Down, `m` -> Mute) so other users can start using it right away. If your remote has extra keys, leave them unbound (`OPT`) so they remain usable in `[LIST]` mode.
+   - Use unified Title Case / official product names:
+     - **Standard buttons:** `Power`, `Up`, `Down`, `Left`, `Right`, `OK`, `Back`, `Home`, `Menu`, `Source`, `Input`, `Guide`, `Info`, `Settings`, `Exit`, `TV`, `Vol Up`, `Vol Down`, `Mute`, `Channel Up`, `Channel Down`, `Play/Pause`, `Rewind`, `Fast Forward`, `0`–`9`.
+     - **App shortcuts:** `YouTube`, `Netflix`, `Prime Video`, `Disney+`, `HBO Max`, `U-NEXT`.
+   - Follow our **Standard Keymap** so users have muscle-memory across remotes, and make sure **no two buttons share the same key**:
+     - `Esc(\`)` -> `Power`, `; . , /` -> `Up`/`Down`/`Left`/`Right`, `Enter` -> `OK`, `Bksp` -> `Back`, `h` -> `Home`, `m` -> `Menu`, `s` -> `Source`/`Input`, `i` -> `Info`, `g` -> `Guide`, `=` / `-` -> `Vol Up` / `Vol Down`, `\` -> `Mute`, `]` / `[` -> `Channel Up`/`Fast Forward` and `Channel Down`/`Rewind`, `p` -> `Play/Pause` (or `Prime Video`).
+     - If your remote has more buttons than keys, leave less-used ones unbound (`OPT`) so they remain available in `[LIST]` mode.
 3. **Test the saved profile** in **2. Emulate Remote** with your real TV / streaming box to make sure the buttons work as expected.
 
 ---
@@ -80,7 +84,7 @@ If you have Python 3 installed, run our validator from the root of `SYBR-Profile
 python scripts/validate_profiles.py
 ```
 
-The script checks JSON syntax, size limits (`<= 32 KB` for internal Flash safety), filename & `profileName` length, required SYBR fields, and ensures no private MAC/pairing keys exist. GitHub Actions also runs this automatically on every Pull Request.
+The script checks JSON syntax, size limits (`<= 32 KB` for internal Flash safety), filename & `profileName` length, required SYBR fields, exact key labels, **duplicate keybindings**, and ensures no private MAC/pairing keys exist. GitHub Actions also runs this automatically on every Pull Request.
 
 ---
 
@@ -88,13 +92,13 @@ The script checks JSON syntax, size limits (`<= 32 KB` for internal Flash safety
 
 ### Option A: Directly in Browser (No Git Needed!)
 1. Click into the [`profiles/`](profiles) folder on GitHub (or create/open your brand folder), click **Add file -> Upload files**, and upload your edited `.json`.
-2. Add a line for your remote in [`README.md`](README.md) under **Available Remote Profiles**.
+2. Create or update `profiles/<brand>/README.md` with the remote's **Button & Key Mapping** table, and add your brand/profile to [`profiles/README.md`](profiles/README.md) and root [`README.md`](README.md).
 3. Open the Pull Request and mention which TV / streaming device you tested it on.
 
 ### Option B: Using Git CLI
 ```bash
 git checkout -b add-<brand>-<model>
-# Add profiles/<brand>/<File>.json and update README.md
+# Add profiles/<brand>/<File>.json, update profiles/<brand>/README.md, profiles/README.md, and README.md
 python scripts/validate_profiles.py
 git add profiles/ README.md
 git commit -m "feat(profiles): add <Brand> <Remote Name> (<Model>)"
@@ -103,8 +107,9 @@ git push -u origin add-<brand>-<model>
 
 ### Pull Request Checklist
 - [ ] Tested pressing and releasing buttons with SYBR on a real device (or verified capture in Learn Mode)
+- [ ] Unified button names (`Power`, `OK`, `Vol Up`, `Channel Up`, etc.) with zero duplicate keybindings
 - [ ] Filename stem is `<= 32` chars (`[A-Za-z0-9_-]`) under `profiles/<lowercase-brand>/`
 - [ ] `"profileName"` is clean and `<= 25` chars
 - [ ] `"metadata"` includes at least `brand`, `name`, and `model`
 - [ ] `python scripts/validate_profiles.py` passes with 0 errors
-- [ ] Added a row to [`README.md`](README.md)
+- [ ] Added button mapping table to `profiles/<brand>/README.md` and indexed in [`profiles/README.md`](profiles/README.md) + [`README.md`](README.md)

@@ -6,7 +6,7 @@ Community-contributed Bluetooth remote profiles for **[SYBR](https://github.com/
 
 ## How to Use a Profile
 
-1. **Download** the `.json` file for your remote from [`profiles/`](profiles) below.
+1. **Browse & Download** a `.json` profile from the **[Brands & Keymaps Index](profiles/README.md)** or the table below.
 2. **Copy** the `.json` file to your microSD card inside:
    ```text
    /sybr/remotes/<ProfileName>.json
@@ -22,12 +22,26 @@ Community-contributed Bluetooth remote profiles for **[SYBR](https://github.com/
 
 ## Available Remote Profiles
 
-| Brand | Model | Remote Name | Buttons | Compatible Devices | Profile File |
+Browse **[profiles/README.md](profiles/README.md)** for the full brand index, or click a **Brand / Button Map** below to see every Cardputer-Adv shortcut key before downloading:
+
+| Brand | Model | Remote Name | Buttons | Compatible Devices | Button Map & Profile |
 | :--- | :--- | :--- | :---: | :--- | :--- |
-| **Amazon** | `L5B83H` | Alexa Voice Remote (2nd Gen) | 15 | Fire TV Stick (2nd Gen / 4K), Fire TV Cube (1st & 2nd Gen), Fire TV (3rd Gen) | [`Amazon_Alexa_Remote_L5B83H.json`](profiles/amazon/Amazon_Alexa_Remote_L5B83H.json) |
-| **LEONET** | `TR-401` | LEONET Life Stick Remote (BBM) | 18 | LEONET Life Stick (`TS-401`, 2022) | [`LEONET_LifeStick_TR-401.json`](profiles/leonet/LEONET_LifeStick_TR-401.json) |
-| **onn.** | `C008` | onn. Android TV Voice Remote (Ohsung) | 21 | onn. Android TV UHD / FHD Streaming Devices | [`Onn_AndroidTV_C008.json`](profiles/onn/Onn_AndroidTV_C008.json) |
-| **TiVo** | `R37023B` | TiVo Stream 4K Voice Remote (*Creek*) | 30 | TiVo Stream 4K | [`TiVo_Stream_4K_R37023B.json`](profiles/tivo/TiVo_Stream_4K_R37023B.json) |
+| **[Amazon](profiles/amazon/README.md)** | `L5B83H` | Alexa Voice Remote (2nd Gen) | 15 | Fire TV Stick (2nd Gen / 4K), Fire TV Cube (1st & 2nd Gen), Fire TV (3rd Gen) | [Keymap](profiles/amazon/README.md) · [`JSON`](profiles/amazon/Amazon_Alexa_Remote_L5B83H.json) |
+| **[LEONET](profiles/leonet/README.md)** | `TR-401` | LEONET Life Stick Remote (BBM) | 18 | LEONET Life Stick (`TS-401`, 2022) | [Keymap](profiles/leonet/README.md) · [`JSON`](profiles/leonet/LEONET_LifeStick_TR-401.json) |
+| **[onn.](profiles/onn/README.md)** | `C008` | onn. Android TV Voice Remote (Ohsung) | 21 | onn. Android TV UHD / FHD Streaming Devices | [Keymap](profiles/onn/README.md) · [`JSON`](profiles/onn/Onn_AndroidTV_C008.json) |
+| **[TiVo](profiles/tivo/README.md)** | `R37023B` | TiVo Stream 4K Voice Remote (*Creek*) | 30 | TiVo Stream 4K | [Keymap](profiles/tivo/README.md) · [`JSON`](profiles/tivo/TiVo_Stream_4K_R37023B.json) |
+
+---
+
+## Default Keymap Overview
+
+All profiles follow a unified button naming format (`Power`, `OK`, `Vol Up`, `Channel Up`, etc.) and share consistent core Cardputer-Adv shortcuts — with **zero duplicate key mappings** inside any profile:
+
+- **Power:** `Esc(\`)` · **D-Pad:** `;` (Up), `.` (Dn), `,` (Lt), `/` (Rt) · **OK:** `Enter` · **Back:** `Bksp`
+- **Home:** `h` · **Menu:** `m` · **Source / Input:** `s` · **Info:** `i`
+- **Volume:** `=` (Up), `-` (Down), `\` (Mute) · **Channel / Seek:** `]` / `[`
+
+Check each brand folder's `README.md` (linked above) for streaming-app and model-specific shortcuts, or view all buttons on-device in SYBR's **`[LIST]`** mode (`OPT`).
 
 ---
 

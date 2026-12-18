@@ -39,6 +39,40 @@ FORBIDDEN_PRIVACY_KEYS = {
     "peerid",
 }
 
+MODIFIER_COORDS = {(0, 2), (1, 2), (0, 3), (1, 3), (2, 3)}
+
+KEY_VALUE_FIRST = [
+    ["`", "1", "2", "3", "4", "5", "6", "7", "8", "9", "0", "-", "=", ""],
+    ["", "q", "w", "e", "r", "t", "y", "u", "i", "o", "p", "[", "]", "\\"],
+    ["", "", "a", "s", "d", "f", "g", "h", "j", "k", "l", ";", "'", ""],
+    ["", "", "", "z", "x", "c", "v", "b", "n", "m", ",", ".", "/", " "],
+]
+
+
+def format_key_label(x: int, y: int, fn: bool) -> str:
+    if x == 13 and y == 0:
+        base = "Bksp"
+    elif x == 0 and y == 1:
+        base = "Tab"
+    elif x == 13 and y == 2:
+        base = "Enter"
+    elif x == 13 and y == 3:
+        base = "Space"
+    elif x == 0 and y == 0:
+        base = "Esc(`)"
+    elif x == 11 and y == 2:
+        base = "Up(;)"
+    elif x == 11 and y == 3:
+        base = "Dn(.)"
+    elif x == 10 and y == 3:
+        base = "Lt(,)"
+    elif x == 12 and y == 3:
+        base = "Rt(/)"
+    else:
+        ch = KEY_VALUE_FIRST[y][x]
+        base = ch if ch else f"K({x},{y})"
+    return f"Fn+{base}" if fn else base
+
 
 def scan_forbidden_keys(obj: object, path: str, errors: list[str]) -> None:
     if isinstance(obj, dict):
@@ -129,6 +163,7 @@ def validate_profile(path: pathlib.Path) -> tuple[list[str], list[str], int]:
         errors.append(f"{rel}: 'buttons' must be a non-empty list")
     else:
         btn_count = len(buttons)
+        seen_keys: dict[tuple[int, int, bool], str] = {}
         for i, btn in enumerate(buttons):
             if not isinstance(btn, dict):
                 errors.append(f"{rel}: buttons[{i}] must be an object")
@@ -144,6 +179,35 @@ def validate_profile(path: pathlib.Path) -> tuple[list[str], list[str], int]:
             rel_len = btn.get("releaseLength")
             if not isinstance(rel_len, int) or rel_len < 0:
                 errors.append(f"{rel}: buttons[{i}].releaseLength must be a non-negative integer")
+
+            kx = btn.get("keyX")
+            ky = btn.get("keyY")
+            kfn = btn.get("keyFn", False)
+            klabel = btn.get("keyLabel", "")
+            if not isinstance(kx, int) or not isinstance(ky, int) or not isinstance(kfn, bool) or not isinstance(klabel, str):
+                errors.append(f"{rel}: buttons[{i}] has invalid keyX/keyY/keyFn/keyLabel types")
+                continue
+
+            if kx == -1 and ky == -1:
+                if klabel != "":
+                    errors.append(f"{rel}: buttons[{i}] ({b_name}) is unbound so keyLabel must be empty")
+            elif 0 <= kx < 14 and 0 <= ky < 4:
+                if (kx, ky) in MODIFIER_COORDS:
+                    errors.append(f"{rel}: buttons[{i}] ({b_name}) cannot bind modifier-only key ({kx},{ky})")
+                expected_label = format_key_label(kx, ky, kfn)
+                if klabel != expected_label:
+                    errors.append(
+                        f"{rel}: buttons[{i}] ({b_name}) keyLabel '{klabel}' != expected '{expected_label}'"
+                    )
+                coord = (kx, ky, kfn)
+                if coord in seen_keys:
+                    errors.append(
+                        f"{rel}: duplicate key binding '{klabel}' ({coord}) on '{b_name}' and '{seen_keys[coord]}'"
+                    )
+                else:
+                    seen_keys[coord] = str(b_name)
+            else:
+                errors.append(f"{rel}: buttons[{i}] ({b_name}) has out-of-range key coords ({kx},{ky})")
 
     meta = data.get("metadata")
     if not isinstance(meta, dict):

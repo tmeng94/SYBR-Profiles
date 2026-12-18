@@ -43,7 +43,7 @@
   ],
   "buttons": [
     {
-      "name": "power",
+      "name": "Power",
       "reportId": 2,
       "data": "30000000",
       "releaseLength": 4,
@@ -54,7 +54,7 @@
       "addedOrder": 1
     },
     {
-      "name": "up",
+      "name": "Up",
       "reportId": 2,
       "data": "42000000",
       "releaseLength": 4,
@@ -65,7 +65,7 @@
       "addedOrder": 2
     },
     {
-      "name": "down",
+      "name": "Down",
       "reportId": 2,
       "data": "43000000",
       "releaseLength": 4,
@@ -76,7 +76,7 @@
       "addedOrder": 3
     },
     {
-      "name": "left",
+      "name": "Left",
       "reportId": 2,
       "data": "44000000",
       "releaseLength": 4,
@@ -87,7 +87,7 @@
       "addedOrder": 4
     },
     {
-      "name": "right",
+      "name": "Right",
       "reportId": 2,
       "data": "45000000",
       "releaseLength": 4,
@@ -98,7 +98,7 @@
       "addedOrder": 5
     },
     {
-      "name": "source",
+      "name": "Source",
       "reportId": 2,
       "data": "BB010000",
       "releaseLength": 4,
@@ -109,7 +109,7 @@
       "addedOrder": 6
     },
     {
-      "name": "bookmark",
+      "name": "Bookmark",
       "reportId": 2,
       "data": "2A020000",
       "releaseLength": 4,
@@ -120,7 +120,7 @@
       "addedOrder": 7
     },
     {
-      "name": "settings",
+      "name": "Settings",
       "reportId": 2,
       "data": "96000000",
       "releaseLength": 4,
@@ -131,7 +131,7 @@
       "addedOrder": 8
     },
     {
-      "name": "ok",
+      "name": "OK",
       "reportId": 2,
       "data": "41000000",
       "releaseLength": 4,
@@ -142,7 +142,7 @@
       "addedOrder": 9
     },
     {
-      "name": "back",
+      "name": "Back",
       "reportId": 2,
       "data": "24020000",
       "releaseLength": 4,
@@ -153,7 +153,7 @@
       "addedOrder": 10
     },
     {
-      "name": "home",
+      "name": "Home",
       "reportId": 2,
       "data": "23020000",
       "releaseLength": 4,
@@ -164,18 +164,18 @@
       "addedOrder": 11
     },
     {
-      "name": "tv",
+      "name": "TV",
       "reportId": 2,
       "data": "8D000000",
       "releaseLength": 4,
-      "keyX": -1,
-      "keyY": -1,
+      "keyX": 6,
+      "keyY": 3,
       "keyFn": false,
-      "keyLabel": "",
+      "keyLabel": "v",
       "addedOrder": 12
     },
     {
-      "name": "vol up",
+      "name": "Vol Up",
       "reportId": 1,
       "data": "0000800000000000",
       "releaseLength": 8,
@@ -186,7 +186,7 @@
       "addedOrder": 13
     },
     {
-      "name": "vol down",
+      "name": "Vol Down",
       "reportId": 1,
       "data": "0000810000000000",
       "releaseLength": 8,
@@ -197,18 +197,18 @@
       "addedOrder": 14
     },
     {
-      "name": "mute",
+      "name": "Mute",
       "reportId": 2,
       "data": "E2000000",
       "releaseLength": 4,
-      "keyX": 9,
-      "keyY": 3,
+      "keyX": 13,
+      "keyY": 1,
       "keyFn": false,
-      "keyLabel": "m",
+      "keyLabel": "\\",
       "addedOrder": 15
     },
     {
-      "name": "channel up",
+      "name": "Channel Up",
       "reportId": 2,
       "data": "9C000000",
       "releaseLength": 4,
@@ -219,7 +219,7 @@
       "addedOrder": 16
     },
     {
-      "name": "channel down",
+      "name": "Channel Down",
       "reportId": 2,
       "data": "9D000000",
       "releaseLength": 4,
@@ -230,7 +230,7 @@
       "addedOrder": 17
     },
     {
-      "name": "youtube",
+      "name": "YouTube",
       "reportId": 2,
       "data": "77000000",
       "releaseLength": 4,
@@ -241,7 +241,7 @@
       "addedOrder": 18
     },
     {
-      "name": "netflix",
+      "name": "Netflix",
       "reportId": 2,
       "data": "78000000",
       "releaseLength": 4,
@@ -252,7 +252,7 @@
       "addedOrder": 19
     },
     {
-      "name": "disney plus",
+      "name": "Disney+",
       "reportId": 2,
       "data": "79000000",
       "releaseLength": 4,
@@ -263,7 +263,7 @@
       "addedOrder": 20
     },
     {
-      "name": "hbo max",
+      "name": "HBO Max",
       "reportId": 2,
       "data": "7A000000",
       "releaseLength": 4,
