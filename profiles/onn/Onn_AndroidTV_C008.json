@@ -1,0 +1,277 @@
+{
+  "version": 2,
+  "profileName": "onn. Android TV (C008)",
+  "deviceName": "Onn-Remote",
+  "appearance": 0,
+  "modifiedSeq": 2,
+  "manufacturerData": "",
+  "pnpId": "01570905000100",
+  "reportMap": "05010906A1018501050719E029E71500250175019508810295017508810195057501050819012905910295017503910195067508151E25F10507191E29F18100C0050C0901A1018502751095021501268C0219012A8C028100C0",
+  "metadata": {
+    "brand": "onn.",
+    "name": "onn. Android TV Voice Remote (C008)",
+    "description": "Remote Controller (Model C008) manufactured by Ohsung Electronics Co., Ltd. for Walmart onn. Android TV",
+    "manufacturer": "Ohsung Electronics Co., Ltd.",
+    "model": "C008",
+    "variant": "C008-WAL-TD",
+    "hardwareLabel": "010321 V1.30",
+    "compatibleDevices": [
+      "onn. Android TV UHD Streaming Device",
+      "onn. Android TV FHD Streaming Stick"
+    ],
+    "pairingInstructions": "Hold Back and Home buttons together for 3-5 seconds until the LED flashes.",
+    "regulatory": {
+      "fccId": "OZ5C008",
+      "ic": "21703-C008",
+      "giteki": "005-102624",
+      "kc": "R-C-OHS-C008",
+      "anatel": "17093-20-10700",
+      "ifetel": "RCPSIC020-2906",
+      "wpc": "C008-WAL-TD"
+    },
+    "contributor": "tmeng94"
+  },
+  "inputReports": [
+    {
+      "reportId": 2,
+      "length": 4
+    },
+    {
+      "reportId": 1,
+      "length": 8
+    }
+  ],
+  "buttons": [
+    {
+      "name": "power",
+      "reportId": 2,
+      "data": "30000000",
+      "releaseLength": 4,
+      "keyX": 0,
+      "keyY": 0,
+      "keyFn": false,
+      "keyLabel": "Esc(`)",
+      "addedOrder": 1
+    },
+    {
+      "name": "up",
+      "reportId": 2,
+      "data": "42000000",
+      "releaseLength": 4,
+      "keyX": 11,
+      "keyY": 2,
+      "keyFn": false,
+      "keyLabel": "Up(;)",
+      "addedOrder": 2
+    },
+    {
+      "name": "down",
+      "reportId": 2,
+      "data": "43000000",
+      "releaseLength": 4,
+      "keyX": 11,
+      "keyY": 3,
+      "keyFn": false,
+      "keyLabel": "Dn(.)",
+      "addedOrder": 3
+    },
+    {
+      "name": "left",
+      "reportId": 2,
+      "data": "44000000",
+      "releaseLength": 4,
+      "keyX": 10,
+      "keyY": 3,
+      "keyFn": false,
+      "keyLabel": "Lt(,)",
+      "addedOrder": 4
+    },
+    {
+      "name": "right",
+      "reportId": 2,
+      "data": "45000000",
+      "releaseLength": 4,
+      "keyX": 12,
+      "keyY": 3,
+      "keyFn": false,
+      "keyLabel": "Rt(/)",
+      "addedOrder": 5
+    },
+    {
+      "name": "source",
+      "reportId": 2,
+      "data": "BB010000",
+      "releaseLength": 4,
+      "keyX": 3,
+      "keyY": 2,
+      "keyFn": false,
+      "keyLabel": "s",
+      "addedOrder": 6
+    },
+    {
+      "name": "bookmark",
+      "reportId": 2,
+      "data": "2A020000",
+      "releaseLength": 4,
+      "keyX": 7,
+      "keyY": 3,
+      "keyFn": false,
+      "keyLabel": "b",
+      "addedOrder": 7
+    },
+    {
+      "name": "settings",
+      "reportId": 2,
+      "data": "96000000",
+      "releaseLength": 4,
+      "keyX": 5,
+      "keyY": 1,
+      "keyFn": false,
+      "keyLabel": "t",
+      "addedOrder": 8
+    },
+    {
+      "name": "ok",
+      "reportId": 2,
+      "data": "41000000",
+      "releaseLength": 4,
+      "keyX": 13,
+      "keyY": 2,
+      "keyFn": false,
+      "keyLabel": "Enter",
+      "addedOrder": 9
+    },
+    {
+      "name": "back",
+      "reportId": 2,
+      "data": "24020000",
+      "releaseLength": 4,
+      "keyX": 13,
+      "keyY": 0,
+      "keyFn": false,
+      "keyLabel": "Bksp",
+      "addedOrder": 10
+    },
+    {
+      "name": "home",
+      "reportId": 2,
+      "data": "23020000",
+      "releaseLength": 4,
+      "keyX": 7,
+      "keyY": 2,
+      "keyFn": false,
+      "keyLabel": "h",
+      "addedOrder": 11
+    },
+    {
+      "name": "tv",
+      "reportId": 2,
+      "data": "8D000000",
+      "releaseLength": 4,
+      "keyX": -1,
+      "keyY": -1,
+      "keyFn": false,
+      "keyLabel": "",
+      "addedOrder": 12
+    },
+    {
+      "name": "vol up",
+      "reportId": 1,
+      "data": "0000800000000000",
+      "releaseLength": 8,
+      "keyX": 12,
+      "keyY": 0,
+      "keyFn": false,
+      "keyLabel": "=",
+      "addedOrder": 13
+    },
+    {
+      "name": "vol down",
+      "reportId": 1,
+      "data": "0000810000000000",
+      "releaseLength": 8,
+      "keyX": 11,
+      "keyY": 0,
+      "keyFn": false,
+      "keyLabel": "-",
+      "addedOrder": 14
+    },
+    {
+      "name": "mute",
+      "reportId": 2,
+      "data": "E2000000",
+      "releaseLength": 4,
+      "keyX": 9,
+      "keyY": 3,
+      "keyFn": false,
+      "keyLabel": "m",
+      "addedOrder": 15
+    },
+    {
+      "name": "channel up",
+      "reportId": 2,
+      "data": "9C000000",
+      "releaseLength": 4,
+      "keyX": 12,
+      "keyY": 1,
+      "keyFn": false,
+      "keyLabel": "]",
+      "addedOrder": 16
+    },
+    {
+      "name": "channel down",
+      "reportId": 2,
+      "data": "9D000000",
+      "releaseLength": 4,
+      "keyX": 11,
+      "keyY": 1,
+      "keyFn": false,
+      "keyLabel": "[",
+      "addedOrder": 17
+    },
+    {
+      "name": "youtube",
+      "reportId": 2,
+      "data": "77000000",
+      "releaseLength": 4,
+      "keyX": 6,
+      "keyY": 1,
+      "keyFn": false,
+      "keyLabel": "y",
+      "addedOrder": 18
+    },
+    {
+      "name": "netflix",
+      "reportId": 2,
+      "data": "78000000",
+      "releaseLength": 4,
+      "keyX": 8,
+      "keyY": 3,
+      "keyFn": false,
+      "keyLabel": "n",
+      "addedOrder": 19
+    },
+    {
+      "name": "disney plus",
+      "reportId": 2,
+      "data": "79000000",
+      "releaseLength": 4,
+      "keyX": 4,
+      "keyY": 2,
+      "keyFn": false,
+      "keyLabel": "d",
+      "addedOrder": 20
+    },
+    {
+      "name": "hbo max",
+      "reportId": 2,
+      "data": "7A000000",
+      "releaseLength": 4,
+      "keyX": 4,
+      "keyY": 3,
+      "keyFn": false,
+      "keyLabel": "x",
+      "addedOrder": 21
+    }
+  ]
+}

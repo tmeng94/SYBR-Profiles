@@ -1,0 +1,378 @@
+{
+  "version": 2,
+  "profileName": "TiVo Stream 4K (R37023B)",
+  "deviceName": "TiVo Remote",
+  "appearance": 384,
+  "modifiedSeq": 3,
+  "manufacturerData": "930000C0",
+  "pnpId": "01710405121001",
+  "reportMap": "05010907A101850175019508050719E029E71500250181028101750195050508190129059102950391017508950626FF00050719002AFF008100C0050C0901A101850C19002AFF0375109502150026FF038100C0050C0901A101851019002AFF0375109502150026FF038100C006F0FFA10185F406F0FF090375089501150026FF00910285F506F0FF090375089501150026FF008102C0",
+  "metadata": {
+    "brand": "TiVo",
+    "name": "TiVo Stream 4K Voice Remote (Creek)",
+    "description": "TiVo Creek Android TV Voice Remote Control Unit (RCU) for TiVo Stream 4K (2019)",
+    "manufacturer": "Universal Electronics Inc. (UEI)",
+    "model": "R37023B",
+    "codename": "Creek",
+    "partNumber": "R37023BA00-00002 Y193700",
+    "compatibleDevices": [
+      "TiVo Stream 4K"
+    ],
+    "pairingInstructions": "Hold the TiVo and Back buttons together until the activity light turns solid red, then release.",
+    "regulatory": {
+      "fccId": "MG3-R37023B",
+      "ic": "2575A-R37023B"
+    },
+    "contributor": "tmeng94"
+  },
+  "inputReports": [
+    {
+      "reportId": 1,
+      "length": 8
+    },
+    {
+      "reportId": 12,
+      "length": 4
+    },
+    {
+      "reportId": 16,
+      "length": 4
+    },
+    {
+      "reportId": 245,
+      "length": 0
+    }
+  ],
+  "buttons": [
+    {
+      "name": "Power",
+      "reportId": 16,
+      "data": "30000000",
+      "releaseLength": 4,
+      "keyX": 0,
+      "keyY": 0,
+      "keyFn": false,
+      "keyLabel": "Esc(`)",
+      "addedOrder": 1
+    },
+    {
+      "name": "Input",
+      "reportId": 16,
+      "data": "82000000",
+      "releaseLength": 4,
+      "keyX": -1,
+      "keyY": -1,
+      "keyFn": false,
+      "keyLabel": "",
+      "addedOrder": 2
+    },
+    {
+      "name": "Guide",
+      "reportId": 16,
+      "data": "8D000000",
+      "releaseLength": 4,
+      "keyX": 6,
+      "keyY": 2,
+      "keyFn": false,
+      "keyLabel": "g",
+      "addedOrder": 3
+    },
+    {
+      "name": "Vol Up",
+      "reportId": 16,
+      "data": "E9000000",
+      "releaseLength": 4,
+      "keyX": 12,
+      "keyY": 0,
+      "keyFn": false,
+      "keyLabel": "=",
+      "addedOrder": 4
+    },
+    {
+      "name": "Vol Down",
+      "reportId": 16,
+      "data": "EA000000",
+      "releaseLength": 4,
+      "keyX": 11,
+      "keyY": 0,
+      "keyFn": false,
+      "keyLabel": "-",
+      "addedOrder": 5
+    },
+    {
+      "name": "Channel Up",
+      "reportId": 16,
+      "data": "9C000000",
+      "releaseLength": 4,
+      "keyX": 12,
+      "keyY": 1,
+      "keyFn": false,
+      "keyLabel": "]",
+      "addedOrder": 6
+    },
+    {
+      "name": "Channel Down",
+      "reportId": 16,
+      "data": "9D000000",
+      "releaseLength": 4,
+      "keyX": 11,
+      "keyY": 1,
+      "keyFn": false,
+      "keyLabel": "[",
+      "addedOrder": 7
+    },
+    {
+      "name": "TiVo",
+      "reportId": 12,
+      "data": "23020000",
+      "releaseLength": 4,
+      "keyX": 5,
+      "keyY": 1,
+      "keyFn": false,
+      "keyLabel": "t",
+      "addedOrder": 8
+    },
+    {
+      "name": "Mute",
+      "reportId": 16,
+      "data": "E2000000",
+      "releaseLength": 4,
+      "keyX": -1,
+      "keyY": -1,
+      "keyFn": false,
+      "keyLabel": "",
+      "addedOrder": 9
+    },
+    {
+      "name": "Info",
+      "reportId": 16,
+      "data": "09020000",
+      "releaseLength": 4,
+      "keyX": 8,
+      "keyY": 1,
+      "keyFn": false,
+      "keyLabel": "i",
+      "addedOrder": 10
+    },
+    {
+      "name": "Up",
+      "reportId": 12,
+      "data": "42000000",
+      "releaseLength": 4,
+      "keyX": 11,
+      "keyY": 2,
+      "keyFn": false,
+      "keyLabel": "Up(;)",
+      "addedOrder": 11
+    },
+    {
+      "name": "Down",
+      "reportId": 12,
+      "data": "43000000",
+      "releaseLength": 4,
+      "keyX": 11,
+      "keyY": 3,
+      "keyFn": false,
+      "keyLabel": "Dn(.)",
+      "addedOrder": 12
+    },
+    {
+      "name": "Left",
+      "reportId": 12,
+      "data": "44000000",
+      "releaseLength": 4,
+      "keyX": 10,
+      "keyY": 3,
+      "keyFn": false,
+      "keyLabel": "Lt(,)",
+      "addedOrder": 13
+    },
+    {
+      "name": "Right",
+      "reportId": 12,
+      "data": "45000000",
+      "releaseLength": 4,
+      "keyX": 12,
+      "keyY": 3,
+      "keyFn": false,
+      "keyLabel": "Rt(/)",
+      "addedOrder": 14
+    },
+    {
+      "name": "OK",
+      "reportId": 12,
+      "data": "41000000",
+      "releaseLength": 4,
+      "keyX": 13,
+      "keyY": 2,
+      "keyFn": false,
+      "keyLabel": "Enter",
+      "addedOrder": 15
+    },
+    {
+      "name": "Back",
+      "reportId": 12,
+      "data": "24020000",
+      "releaseLength": 4,
+      "keyX": 13,
+      "keyY": 0,
+      "keyFn": false,
+      "keyLabel": "Bksp",
+      "addedOrder": 16
+    },
+    {
+      "name": "Exit",
+      "reportId": 16,
+      "data": "A4010000",
+      "releaseLength": 4,
+      "keyX": 3,
+      "keyY": 1,
+      "keyFn": false,
+      "keyLabel": "e",
+      "addedOrder": 17
+    },
+    {
+      "name": "VOD",
+      "reportId": 16,
+      "data": "85000000",
+      "releaseLength": 4,
+      "keyX": 6,
+      "keyY": 3,
+      "keyFn": false,
+      "keyLabel": "v",
+      "addedOrder": 18
+    },
+    {
+      "name": "Menu",
+      "reportId": 12,
+      "data": "A2010000",
+      "releaseLength": 4,
+      "keyX": 9,
+      "keyY": 3,
+      "keyFn": false,
+      "keyLabel": "m",
+      "addedOrder": 19
+    },
+    {
+      "name": "Netflix",
+      "reportId": 16,
+      "data": "C8010000",
+      "releaseLength": 4,
+      "keyX": 8,
+      "keyY": 3,
+      "keyFn": false,
+      "keyLabel": "n",
+      "addedOrder": 20
+    },
+    {
+      "name": "1",
+      "reportId": 1,
+      "data": "00001E0000000000",
+      "releaseLength": 8,
+      "keyX": 1,
+      "keyY": 0,
+      "keyFn": false,
+      "keyLabel": "1",
+      "addedOrder": 21
+    },
+    {
+      "name": "2",
+      "reportId": 1,
+      "data": "00001F0000000000",
+      "releaseLength": 8,
+      "keyX": 2,
+      "keyY": 0,
+      "keyFn": false,
+      "keyLabel": "2",
+      "addedOrder": 22
+    },
+    {
+      "name": "3",
+      "reportId": 1,
+      "data": "0000200000000000",
+      "releaseLength": 8,
+      "keyX": 3,
+      "keyY": 0,
+      "keyFn": false,
+      "keyLabel": "3",
+      "addedOrder": 23
+    },
+    {
+      "name": "4",
+      "reportId": 1,
+      "data": "0000210000000000",
+      "releaseLength": 8,
+      "keyX": 4,
+      "keyY": 0,
+      "keyFn": false,
+      "keyLabel": "4",
+      "addedOrder": 24
+    },
+    {
+      "name": "5",
+      "reportId": 1,
+      "data": "0000220000000000",
+      "releaseLength": 8,
+      "keyX": 5,
+      "keyY": 0,
+      "keyFn": false,
+      "keyLabel": "5",
+      "addedOrder": 25
+    },
+    {
+      "name": "6",
+      "reportId": 1,
+      "data": "0000230000000000",
+      "releaseLength": 8,
+      "keyX": 6,
+      "keyY": 0,
+      "keyFn": false,
+      "keyLabel": "6",
+      "addedOrder": 26
+    },
+    {
+      "name": "7",
+      "reportId": 1,
+      "data": "0000240000000000",
+      "releaseLength": 8,
+      "keyX": 7,
+      "keyY": 0,
+      "keyFn": false,
+      "keyLabel": "7",
+      "addedOrder": 27
+    },
+    {
+      "name": "8",
+      "reportId": 1,
+      "data": "0000250000000000",
+      "releaseLength": 8,
+      "keyX": 8,
+      "keyY": 0,
+      "keyFn": false,
+      "keyLabel": "8",
+      "addedOrder": 28
+    },
+    {
+      "name": "9",
+      "reportId": 1,
+      "data": "0000260000000000",
+      "releaseLength": 8,
+      "keyX": 9,
+      "keyY": 0,
+      "keyFn": false,
+      "keyLabel": "9",
+      "addedOrder": 29
+    },
+    {
+      "name": "0",
+      "reportId": 1,
+      "data": "0000270000000000",
+      "releaseLength": 8,
+      "keyX": 10,
+      "keyY": 0,
+      "keyFn": false,
+      "keyLabel": "0",
+      "addedOrder": 30
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "version": 2,
+  "profileName": "Alexa Remote 2nd (L5B83H)",
+  "deviceName": "AR",
+  "appearance": 960,
+  "modifiedSeq": 1,
+  "manufacturerData": "71010413",
+  "pnpId": "02710113040000",
+  "reportMap": "05010906A1010507850195037508150025FF190029FF8100C0050C0901A1018502950275101500269C0219002A9C028100C00600FF0900A10185F095507508150025FF810085F1950375080900810285F2950175080900910285F3950A750809009102C0050C0901A101850305010906A102050609201500266400750895018102C0C0",
+  "metadata": {
+    "brand": "Amazon",
+    "name": "Alexa Voice Remote (2nd Gen)",
+    "description": "Alexa Voice Remote (2nd Gen) with TV power, volume, and mute controls",
+    "manufacturer": "Amazon",
+    "model": "L5B83H",
+    "compatibleDevices": [
+      "Amazon Fire TV Stick (2nd Gen)",
+      "Amazon Fire TV Stick 4K",
+      "Amazon Fire TV Cube (1st & 2nd Gen)",
+      "Amazon Fire TV (3rd Gen)"
+    ],
+    "pairingInstructions": "Hold the Home button for 10-15 seconds until the LED flashes rapidly.",
+    "regulatory": {
+      "fccId": "2AN7U-5463",
+      "ic": "23445-5463",
+      "giteki": "201-180360"
+    },
+    "contributor": "tmeng94"
+  },
+  "inputReports": [
+    {
+      "reportId": 1,
+      "length": 3
+    },
+    {
+      "reportId": 2,
+      "length": 4
+    },
+    {
+      "reportId": 240,
+      "length": 0
+    },
+    {
+      "reportId": 241,
+      "length": 0
+    }
+  ],
+  "buttons": [
+    {
+      "name": "Power",
+      "reportId": 1,
+      "data": "660000",
+      "releaseLength": 3,
+      "keyX": 0,
+      "keyY": 0,
+      "keyFn": false,
+      "keyLabel": "Esc(`)",
+      "addedOrder": 1
+    },
+    {
+      "name": "Up",
+      "reportId": 1,
+      "data": "520000",
+      "releaseLength": 3,
+      "keyX": 11,
+      "keyY": 2,
+      "keyFn": false,
+      "keyLabel": "Up(;)",
+      "addedOrder": 2
+    },
+    {
+      "name": "Down",
+      "reportId": 1,
+      "data": "510000",
+      "releaseLength": 3,
+      "keyX": 11,
+      "keyY": 3,
+      "keyFn": false,
+      "keyLabel": "Dn(.)",
+      "addedOrder": 3
+    },
+    {
+      "name": "Left",
+      "reportId": 1,
+      "data": "500000",
+      "releaseLength": 3,
+      "keyX": 10,
+      "keyY": 3,
+      "keyFn": false,
+      "keyLabel": "Lt(,)",
+      "addedOrder": 4
+    },
+    {
+      "name": "Right",
+      "reportId": 1,
+      "data": "4F0000",
+      "releaseLength": 3,
+      "keyX": 12,
+      "keyY": 3,
+      "keyFn": false,
+      "keyLabel": "Rt(/)",
+      "addedOrder": 5
+    },
+    {
+      "name": "OK",
+      "reportId": 1,
+      "data": "580000",
+      "releaseLength": 3,
+      "keyX": 13,
+      "keyY": 2,
+      "keyFn": false,
+      "keyLabel": "Enter",
+      "addedOrder": 6
+    },
+    {
+      "name": "Back",
+      "reportId": 1,
+      "data": "F10000",
+      "releaseLength": 3,
+      "keyX": 13,
+      "keyY": 0,
+      "keyFn": false,
+      "keyLabel": "Bksp",
+      "addedOrder": 7
+    },
+    {
+      "name": "Home",
+      "reportId": 2,
+      "data": "23020000",
+      "releaseLength": 4,
+      "keyX": 7,
+      "keyY": 2,
+      "keyFn": false,
+      "keyLabel": "h",
+      "addedOrder": 8
+    },
+    {
+      "name": "Menu",
+      "reportId": 2,
+      "data": "40000000",
+      "releaseLength": 4,
+      "keyX": 9,
+      "keyY": 3,
+      "keyFn": false,
+      "keyLabel": "m",
+      "addedOrder": 9
+    },
+    {
+      "name": "Rewind",
+      "reportId": 2,
+      "data": "B4000000",
+      "releaseLength": 4,
+      "keyX": 11,
+      "keyY": 1,
+      "keyFn": false,
+      "keyLabel": "[",
+      "addedOrder": 10
+    },
+    {
+      "name": "Play/Pause",
+      "reportId": 2,
+      "data": "CD000000",
+      "releaseLength": 4,
+      "keyX": 10,
+      "keyY": 1,
+      "keyFn": false,
+      "keyLabel": "p",
+      "addedOrder": 11
+    },
+    {
+      "name": "Fast Forward",
+      "reportId": 2,
+      "data": "B3000000",
+      "releaseLength": 4,
+      "keyX": 12,
+      "keyY": 1,
+      "keyFn": false,
+      "keyLabel": "]",
+      "addedOrder": 12
+    },
+    {
+      "name": "Vol Up",
+      "reportId": 2,
+      "data": "E9000000",
+      "releaseLength": 4,
+      "keyX": 12,
+      "keyY": 0,
+      "keyFn": false,
+      "keyLabel": "=",
+      "addedOrder": 13
+    },
+    {
+      "name": "Vol Down",
+      "reportId": 2,
+      "data": "EA000000",
+      "releaseLength": 4,
+      "keyX": 11,
+      "keyY": 0,
+      "keyFn": false,
+      "keyLabel": "-",
+      "addedOrder": 14
+    },
+    {
+      "name": "Mute",
+      "reportId": 2,
+      "data": "E2000000",
+      "releaseLength": 4,
+      "keyX": 13,
+      "keyY": 1,
+      "keyFn": false,
+      "keyLabel": "\\",
+      "addedOrder": 15
+    }
+  ]
+}

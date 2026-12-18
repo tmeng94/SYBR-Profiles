@@ -1,0 +1,240 @@
+{
+  "version": 2,
+  "profileName": "LEONET Life Stick TR-401",
+  "deviceName": "TR-401 Remote",
+  "appearance": 384,
+  "modifiedSeq": 1,
+  "manufacturerData": "",
+  "pnpId": "015D0001000300",
+  "reportMap": "050C0901A10185021500250175019518096A09940A2302094409B0094509410AA20109F50A2102094309420A240209400900090009E209EA0930099609E90900090009008102C00600FF0900A101855A95FF7508150025FF190029FF8100C0",
+  "metadata": {
+    "brand": "LEONET",
+    "name": "LEONET Life Stick Remote Controller TR-401",
+    "description": "Remote Controller TR-401 for TV Stick TS-401 (Leopalace21 LEONET Life Stick, 2022), designed by BBM in Tokyo",
+    "manufacturer": "BBM (Designed by BBM in Tokyo)",
+    "model": "TR-401",
+    "compatibleDevices": [
+      "LEONET Life Stick (TS-401)"
+    ],
+    "pairingInstructions": "Press and hold Back and Home (or follow on-screen Life Stick pairing prompt) until the indicator blinks.",
+    "regulatory": {
+      "gitekiR": "007-AD0155",
+      "gitekiT": "D15-0022007"
+    },
+    "contributor": "tmeng94"
+  },
+  "inputReports": [
+    {
+      "reportId": 1,
+      "length": 0
+    },
+    {
+      "reportId": 90,
+      "length": 0
+    },
+    {
+      "reportId": 2,
+      "length": 3
+    }
+  ],
+  "buttons": [
+    {
+      "name": "power",
+      "reportId": 2,
+      "data": "000004",
+      "releaseLength": 3,
+      "keyX": 0,
+      "keyY": 0,
+      "keyFn": false,
+      "keyLabel": "Esc(`)",
+      "addedOrder": 1
+    },
+    {
+      "name": "source",
+      "reportId": 2,
+      "data": "000008",
+      "releaseLength": 3,
+      "keyX": 3,
+      "keyY": 2,
+      "keyFn": false,
+      "keyLabel": "s",
+      "addedOrder": 2
+    },
+    {
+      "name": "up",
+      "reportId": 2,
+      "data": "000800",
+      "releaseLength": 3,
+      "keyX": 11,
+      "keyY": 2,
+      "keyFn": false,
+      "keyLabel": "Up(;)",
+      "addedOrder": 3
+    },
+    {
+      "name": "down",
+      "reportId": 2,
+      "data": "000400",
+      "releaseLength": 3,
+      "keyX": 11,
+      "keyY": 3,
+      "keyFn": false,
+      "keyLabel": "Dn(.)",
+      "addedOrder": 4
+    },
+    {
+      "name": "left",
+      "reportId": 2,
+      "data": "080000",
+      "releaseLength": 3,
+      "keyX": 10,
+      "keyY": 3,
+      "keyFn": false,
+      "keyLabel": "Lt(,)",
+      "addedOrder": 5
+    },
+    {
+      "name": "right",
+      "reportId": 2,
+      "data": "200000",
+      "releaseLength": 3,
+      "keyX": 12,
+      "keyY": 3,
+      "keyFn": false,
+      "keyLabel": "Rt(/)",
+      "addedOrder": 6
+    },
+    {
+      "name": "ok",
+      "reportId": 2,
+      "data": "400000",
+      "releaseLength": 3,
+      "keyX": 13,
+      "keyY": 2,
+      "keyFn": false,
+      "keyLabel": "Enter",
+      "addedOrder": 7
+    },
+    {
+      "name": "back",
+      "reportId": 2,
+      "data": "001000",
+      "releaseLength": 3,
+      "keyX": 13,
+      "keyY": 0,
+      "keyFn": false,
+      "keyLabel": "Bksp",
+      "addedOrder": 8
+    },
+    {
+      "name": "Home",
+      "reportId": 2,
+      "data": "040000",
+      "releaseLength": 3,
+      "keyX": 7,
+      "keyY": 2,
+      "keyFn": false,
+      "keyLabel": "h",
+      "addedOrder": 9
+    },
+    {
+      "name": "vol up",
+      "reportId": 2,
+      "data": "000010",
+      "releaseLength": 3,
+      "keyX": 12,
+      "keyY": 0,
+      "keyFn": false,
+      "keyLabel": "=",
+      "addedOrder": 10
+    },
+    {
+      "name": "vol down",
+      "reportId": 2,
+      "data": "000002",
+      "releaseLength": 3,
+      "keyX": 11,
+      "keyY": 0,
+      "keyFn": false,
+      "keyLabel": "-",
+      "addedOrder": 11
+    },
+    {
+      "name": "info",
+      "reportId": 2,
+      "data": "800000",
+      "releaseLength": 3,
+      "keyX": 8,
+      "keyY": 1,
+      "keyFn": false,
+      "keyLabel": "i",
+      "addedOrder": 12
+    },
+    {
+      "name": "mute",
+      "reportId": 2,
+      "data": "000001",
+      "releaseLength": 3,
+      "keyX": 9,
+      "keyY": 3,
+      "keyFn": false,
+      "keyLabel": "m",
+      "addedOrder": 13
+    },
+    {
+      "name": "shopping",
+      "reportId": 2,
+      "data": "020000",
+      "releaseLength": 3,
+      "keyX": 10,
+      "keyY": 1,
+      "keyFn": false,
+      "keyLabel": "p",
+      "addedOrder": 14
+    },
+    {
+      "name": "u-next",
+      "reportId": 2,
+      "data": "002000",
+      "releaseLength": 3,
+      "keyX": 7,
+      "keyY": 1,
+      "keyFn": false,
+      "keyLabel": "u",
+      "addedOrder": 15
+    },
+    {
+      "name": "netflix",
+      "reportId": 2,
+      "data": "010000",
+      "releaseLength": 3,
+      "keyX": 8,
+      "keyY": 3,
+      "keyFn": false,
+      "keyLabel": "n",
+      "addedOrder": 16
+    },
+    {
+      "name": "youtube",
+      "reportId": 2,
+      "data": "100000",
+      "releaseLength": 3,
+      "keyX": 6,
+      "keyY": 1,
+      "keyFn": false,
+      "keyLabel": "y",
+      "addedOrder": 17
+    },
+    {
+      "name": "prime video",
+      "reportId": 2,
+      "data": "000100",
+      "releaseLength": 3,
+      "keyX": 2,
+      "keyY": 2,
+      "keyFn": false,
+      "keyLabel": "a",
+      "addedOrder": 18
+    }
+  ]
+}
