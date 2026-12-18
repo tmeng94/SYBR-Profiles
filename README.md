@@ -55,4 +55,4 @@ See **[CONTRIBUTING.md](CONTRIBUTING.md)** for step-by-step instructions (no cod
 
 ## License
 
-Licensed under the [MIT License](LICENSE). Copyright (c) 2026 Te Meng.
+Licensed under the [MIT License](LICENSE). Copyright (c) 2026 The SYBR-Profiles Contributors.
